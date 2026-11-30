@@ -40,17 +40,23 @@
 **Tools**
 - Git | GitHub | VS Code
 
+---
+
 ## 🚀 Featured Projects
 
 ### 🩺 Sweety – Blood Glucose Tracker
+
 A web application to track glucose readings and generate reports.
 
 [View Project](https://github.com/po815/health-dashboard)
 
 ### 🌐 Personal Portfolio
+
 My personal developer portfolio.
 
 [View Portfolio](https://po815.github.io/PoojakumaresanPortofoilo/)
+
+---
 
 ## 📊 GitHub Statistics
 
@@ -62,11 +68,35 @@ My personal developer portfolio.
 
 </div>
 
+---
+
+## 🧩 LeetCode Statistics
+
+<div align="center">
+
+<img src="https://leetcard.jacoblin.cool/Pooja0702?theme=dark&font=Baloo&ext=heatmap" width="80%"/>
+
+<br/>
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-View%20Profile-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/Pooja0702/)
+
+</div>
+
+---
+
 ## 🤝 Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/pooja-k-8556192a5)
-- [GitHub](https://github.com/po815)
-- [Portfolio](https://po815.github.io/PoojakumaresanPortofoilo/)
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/pooja-k-8556192a5)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/po815)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=google-chrome)](https://po815.github.io/PoojakumaresanPortofoilo/)
+
+</div>
+
+---
 
 <div align="center">
 
